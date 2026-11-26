@@ -1,0 +1,3 @@
+.env
+**/.env
+g_gemini_*_chroma_vectorstore/
